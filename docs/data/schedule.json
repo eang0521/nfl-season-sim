@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-01T13:47:57.466Z",
+  "updatedAt": "2026-12-02T10:16:01.406Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2137,6 +2137,17 @@
       "awayScore": null
     },
     {
+      "id": "2026_14_KC_CIN",
+      "week": 14,
+      "seasonType": "REG",
+      "date": "2026-12-13T18:00Z",
+      "home": "CIN",
+      "away": "KC",
+      "completed": false,
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
       "id": "2026_14_ATL_CLE",
       "week": 14,
       "seasonType": "REG",
@@ -2231,17 +2242,6 @@
       "date": "2026-12-13T21:05Z",
       "home": "LV",
       "away": "LAC",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_14_KC_CIN",
-      "week": 14,
-      "seasonType": "REG",
-      "date": "2026-12-13T21:25Z",
-      "home": "CIN",
-      "away": "KC",
       "completed": false,
       "homeScore": null,
       "awayScore": null
