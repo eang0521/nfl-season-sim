@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:11:38.380Z",
+  "updatedAt": "2026-12-10T02:30:19.821Z",
   "source": "https://site.api.espn.com/apis/fitt/v3/sports/football/nfl/powerindex?limit=1000",
   "ratings": {
     "SF": {
@@ -93,8 +93,8 @@
       "def": -1.269
     },
     "NYG": {
-      "fpi": -2.257,
-      "off": -1.906,
+      "fpi": -2.259,
+      "off": -1.908,
       "def": -0.608
     },
     "NE": {
