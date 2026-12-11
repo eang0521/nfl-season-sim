@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T02:30:21.971Z",
+  "updatedAt": "2026-12-11T08:23:05.027Z",
   "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
   "seasonsUsed": "2006-2026",
-  "gamesUsed": 5624,
+  "gamesUsed": 5625,
   "counts": {
     "0": 125,
     "2": 3,
@@ -11,8 +11,8 @@
     "6": 203,
     "7": 277,
     "8": 20,
-    "9": 177,
-    "10": 550,
+    "9": 178,
+    "10": 551,
     "11": 35,
     "12": 112,
     "13": 495,
