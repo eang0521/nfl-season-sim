@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:16:04.049Z",
+  "updatedAt": "2026-12-13T03:58:46.836Z",
   "source": "https://site.api.espn.com/apis/fitt/v3/sports/football/nfl/powerindex?limit=1000",
   "ratings": {
     "SF": {
@@ -8,7 +8,7 @@
       "def": 0.756
     },
     "KC": {
-      "fpi": 5.715,
+      "fpi": 5.766,
       "off": 3.759,
       "def": 2.747
     },
