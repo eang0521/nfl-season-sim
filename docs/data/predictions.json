@@ -1,181 +1,181 @@
 {
-  "updatedAt": "2026-12-14T12:00:18.307Z",
+  "updatedAt": "2026-12-15T13:13:53.758Z",
   "simCount": 10000,
-  "basedOnCompletedGames": 207,
+  "basedOnCompletedGames": 208,
   "fpiRatings": {
     "SF": {
-      "fpi": 8.558,
-      "off": 7.72,
-      "def": 1.207
+      "fpi": 8.55,
+      "off": 7.731,
+      "def": 1.198
     },
     "KC": {
-      "fpi": 5.523,
-      "off": 3.381,
-      "def": 2.856
+      "fpi": 5.48,
+      "off": 3.373,
+      "def": 2.843
+    },
+    "JAX": {
+      "fpi": 5.395,
+      "off": 1.551,
+      "def": 3.294
     },
     "BUF": {
-      "fpi": 5.339,
-      "off": 4.563,
+      "fpi": 5.384,
+      "off": 4.593,
       "def": -0.253
     },
     "SEA": {
-      "fpi": 5.005,
-      "off": 0.684,
-      "def": 3.636
-    },
-    "JAX": {
-      "fpi": 4.703,
-      "off": 1.501,
-      "def": 2.745
+      "fpi": 4.997,
+      "off": 0.699,
+      "def": 3.624
     },
     "LAR": {
-      "fpi": 4.304,
-      "off": 1.925,
-      "def": 3.621
+      "fpi": 4.322,
+      "off": 1.949,
+      "def": 3.611
     },
     "CHI": {
-      "fpi": 4.021,
-      "off": 1.305,
-      "def": 1.784
+      "fpi": 4.093,
+      "off": 1.348,
+      "def": 1.804
     },
     "CIN": {
-      "fpi": 3.506,
-      "off": 4.331,
-      "def": -0.975
+      "fpi": 3.525,
+      "off": 4.375,
+      "def": -1.015
     },
     "DET": {
-      "fpi": 3.292,
-      "off": 3.697,
-      "def": -0.984
+      "fpi": 3.278,
+      "off": 3.684,
+      "def": -0.98
     },
     "DEN": {
-      "fpi": 2.113,
-      "off": 0.027,
-      "def": 1.834
+      "fpi": 2.122,
+      "off": 0.082,
+      "def": 1.77
     },
     "MIN": {
-      "fpi": 2.026,
-      "off": -2.797,
-      "def": 3.76
+      "fpi": 2.089,
+      "off": -2.735,
+      "def": 3.75
     },
     "HOU": {
-      "fpi": 1.956,
-      "off": 0.741,
-      "def": 1.214
+      "fpi": 1.985,
+      "off": 0.791,
+      "def": 1.185
     },
     "GB": {
-      "fpi": 1.547,
-      "off": 1.714,
-      "def": 0.205
-    },
-    "PIT": {
-      "fpi": 1.387,
-      "off": 0.571,
-      "def": 0.509
+      "fpi": 1.542,
+      "off": 1.731,
+      "def": 0.182
     },
     "TB": {
-      "fpi": 1.086,
-      "off": -0.896,
-      "def": 1.289
+      "fpi": 1.054,
+      "off": -0.886,
+      "def": 1.249
     },
     "DAL": {
-      "fpi": 1.026,
-      "off": 4.446,
-      "def": -3.664
+      "fpi": 1.017,
+      "off": 4.45,
+      "def": -3.674
+    },
+    "PIT": {
+      "fpi": 0.087,
+      "off": -0.661,
+      "def": 0.5
     },
     "CAR": {
-      "fpi": -0.852,
-      "off": 0.82,
-      "def": -1.736
+      "fpi": -0.826,
+      "off": 0.842,
+      "def": -1.726
     },
     "WSH": {
-      "fpi": -2.278,
+      "fpi": -2.275,
       "off": -0.895,
-      "def": -1.074
+      "def": -1.071
     },
     "IND": {
-      "fpi": -2.574,
-      "off": -2.67,
-      "def": -0.322
+      "fpi": -2.523,
+      "off": -2.567,
+      "def": -0.35
     },
     "NYG": {
-      "fpi": -2.943,
-      "off": -2.014,
-      "def": -0.952
+      "fpi": -2.862,
+      "off": -1.941,
+      "def": -0.947
     },
     "LAC": {
-      "fpi": -3.211,
-      "off": -3.363,
-      "def": -0.095
+      "fpi": -3.203,
+      "off": -3.342,
+      "def": -0.113
     },
     "BAL": {
-      "fpi": -3.439,
-      "off": -2.417,
-      "def": -0.653
+      "fpi": -3.42,
+      "off": -2.381,
+      "def": -0.669
     },
     "NE": {
-      "fpi": -3.615,
-      "off": -4.548,
-      "def": 0.761
+      "fpi": -3.61,
+      "off": -4.503,
+      "def": 0.712
     },
     "NYJ": {
-      "fpi": -4.393,
-      "off": -2.711,
-      "def": -2.275
+      "fpi": -4.373,
+      "off": -2.703,
+      "def": -2.279
     },
     "CLE": {
-      "fpi": -4.796,
-      "off": -4.756,
-      "def": 0.222
+      "fpi": -4.739,
+      "off": -4.628,
+      "def": 0.167
     },
     "NO": {
-      "fpi": -5.597,
-      "off": -3.755,
-      "def": -1.371
+      "fpi": -5.634,
+      "off": -3.763,
+      "def": -1.406
     },
     "TEN": {
-      "fpi": -5.988,
-      "off": -2.386,
-      "def": -3.016
-    },
-    "ATL": {
-      "fpi": -8.357,
-      "off": -6.893,
-      "def": -0.978
+      "fpi": -5.93,
+      "off": -2.309,
+      "def": -3.015
     },
     "PHI": {
-      "fpi": -8.389,
-      "off": -8.054,
-      "def": -0.323
+      "fpi": -8.379,
+      "off": -7.973,
+      "def": -0.383
+    },
+    "ATL": {
+      "fpi": -8.387,
+      "off": -6.88,
+      "def": -1.01
     },
     "LV": {
-      "fpi": -8.516,
-      "off": -6.492,
-      "def": -2.257
+      "fpi": -8.54,
+      "off": -6.522,
+      "def": -2.258
     },
     "ARI": {
-      "fpi": -9.075,
-      "off": -5.864,
-      "def": -3.072
+      "fpi": -9.033,
+      "off": -5.807,
+      "def": -3.089
     },
     "MIA": {
-      "fpi": -9.452,
-      "off": -6.361,
-      "def": -1.642
+      "fpi": -9.446,
+      "off": -6.333,
+      "def": -1.651
     }
   },
   "teams": {
     "BUF": {
       "madePlayoffsPct": 1,
-      "wonDivisionPct": 1,
-      "madeDivisionalPct": 0.9131,
-      "madeConfChampPct": 0.5589,
-      "madeSuperBowlPct": 0.3154,
-      "wonSuperBowlPct": 0.1432,
-      "avgSeedIfMadePlayoffs": 1.4399,
-      "projectedWins": 13.7663,
-      "projectedLosses": 3.2108,
-      "projectedTies": 0.0229
+      "wonDivisionPct": 0.9998,
+      "madeDivisionalPct": 0.9156,
+      "madeConfChampPct": 0.5666,
+      "madeSuperBowlPct": 0.3166,
+      "wonSuperBowlPct": 0.1379,
+      "avgSeedIfMadePlayoffs": 1.4574,
+      "projectedWins": 13.752,
+      "projectedLosses": 3.2265,
+      "projectedTies": 0.0215
     },
     "MIA": {
       "madePlayoffsPct": 0,
@@ -185,117 +185,117 @@
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": null,
-      "projectedWins": 2.0297,
-      "projectedLosses": 14.9363,
-      "projectedTies": 0.034
+      "projectedWins": 2.0335,
+      "projectedLosses": 14.9344,
+      "projectedTies": 0.0321
     },
     "NE": {
-      "madePlayoffsPct": 0.4326,
-      "wonDivisionPct": 0,
-      "madeDivisionalPct": 0.0956,
-      "madeConfChampPct": 0.0191,
-      "madeSuperBowlPct": 0.0033,
-      "wonSuperBowlPct": 0.0007,
-      "avgSeedIfMadePlayoffs": 6.755432269995377,
-      "projectedWins": 8.6746,
-      "projectedLosses": 8.287,
-      "projectedTies": 0.0384
+      "madePlayoffsPct": 0.4591,
+      "wonDivisionPct": 0.0002,
+      "madeDivisionalPct": 0.0936,
+      "madeConfChampPct": 0.0211,
+      "madeSuperBowlPct": 0.0058,
+      "wonSuperBowlPct": 0.0018,
+      "avgSeedIfMadePlayoffs": 6.656937486386409,
+      "projectedWins": 8.6916,
+      "projectedLosses": 8.2672,
+      "projectedTies": 0.0412
     },
     "NYJ": {
-      "madePlayoffsPct": 0.0003,
+      "madePlayoffsPct": 0.0002,
       "wonDivisionPct": 0,
       "madeDivisionalPct": 0.0001,
       "madeConfChampPct": 0,
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": 7,
-      "projectedWins": 5.6194,
-      "projectedLosses": 11.3447,
-      "projectedTies": 0.0359
+      "projectedWins": 5.6155,
+      "projectedLosses": 11.3474,
+      "projectedTies": 0.0371
     },
     "BAL": {
-      "madePlayoffsPct": 0.0001,
+      "madePlayoffsPct": 0.0009,
       "wonDivisionPct": 0,
       "madeDivisionalPct": 0.0001,
       "madeConfChampPct": 0,
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": 7,
-      "projectedWins": 5.5571,
-      "projectedLosses": 11.4101,
-      "projectedTies": 0.0328
+      "projectedWins": 5.6369,
+      "projectedLosses": 11.3307,
+      "projectedTies": 0.0324
     },
     "CIN": {
       "madePlayoffsPct": 0.9889,
-      "wonDivisionPct": 0.6362,
-      "madeDivisionalPct": 0.5637,
-      "madeConfChampPct": 0.266,
-      "madeSuperBowlPct": 0.1234,
-      "wonSuperBowlPct": 0.0503,
-      "avgSeedIfMadePlayoffs": 4.010921225604207,
-      "projectedWins": 11.7943,
-      "projectedLosses": 5.1825,
-      "projectedTies": 0.0232
+      "wonDivisionPct": 0.7441,
+      "madeDivisionalPct": 0.5909,
+      "madeConfChampPct": 0.2691,
+      "madeSuperBowlPct": 0.1232,
+      "wonSuperBowlPct": 0.049,
+      "avgSeedIfMadePlayoffs": 3.8447770249772475,
+      "projectedWins": 11.7926,
+      "projectedLosses": 5.1836,
+      "projectedTies": 0.0238
     },
     "CLE": {
-      "madePlayoffsPct": 0.6205,
-      "wonDivisionPct": 0.0619,
-      "madeDivisionalPct": 0.1319,
-      "madeConfChampPct": 0.0251,
-      "madeSuperBowlPct": 0.0051,
+      "madePlayoffsPct": 0.6489,
+      "wonDivisionPct": 0.0752,
+      "madeDivisionalPct": 0.1332,
+      "madeConfChampPct": 0.0246,
+      "madeSuperBowlPct": 0.0048,
       "wonSuperBowlPct": 0.0005,
-      "avgSeedIfMadePlayoffs": 6.437550362610798,
-      "projectedWins": 9.465,
-      "projectedLosses": 7.5003,
-      "projectedTies": 0.0347
+      "avgSeedIfMadePlayoffs": 6.343966712898752,
+      "projectedWins": 9.4771,
+      "projectedLosses": 7.4851,
+      "projectedTies": 0.0378
     },
     "PIT": {
-      "madePlayoffsPct": 0.9461,
-      "wonDivisionPct": 0.3019,
-      "madeDivisionalPct": 0.3845,
-      "madeConfChampPct": 0.1404,
-      "madeSuperBowlPct": 0.0489,
-      "wonSuperBowlPct": 0.0174,
-      "avgSeedIfMadePlayoffs": 5.052954233167741,
-      "projectedWins": 10.8793,
-      "projectedLosses": 6.0817,
-      "projectedTies": 0.039
+      "madePlayoffsPct": 0.8941,
+      "wonDivisionPct": 0.1807,
+      "madeDivisionalPct": 0.2965,
+      "madeConfChampPct": 0.0875,
+      "madeSuperBowlPct": 0.0261,
+      "wonSuperBowlPct": 0.0083,
+      "avgSeedIfMadePlayoffs": 5.63617045073258,
+      "projectedWins": 10.376,
+      "projectedLosses": 6.5905,
+      "projectedTies": 0.0335
     },
     "HOU": {
-      "madePlayoffsPct": 0.0268,
-      "wonDivisionPct": 0.0182,
-      "madeDivisionalPct": 0.0127,
-      "madeConfChampPct": 0.0044,
-      "madeSuperBowlPct": 0.002,
-      "wonSuperBowlPct": 0.0007,
-      "avgSeedIfMadePlayoffs": 4.962686567164179,
-      "projectedWins": 7.4521,
-      "projectedLosses": 9.5152,
-      "projectedTies": 0.0327
+      "madePlayoffsPct": 0.013,
+      "wonDivisionPct": 0.0041,
+      "madeDivisionalPct": 0.006,
+      "madeConfChampPct": 0.0026,
+      "madeSuperBowlPct": 0.0016,
+      "wonSuperBowlPct": 0.0006,
+      "avgSeedIfMadePlayoffs": 6.046153846153846,
+      "projectedWins": 7.4334,
+      "projectedLosses": 9.5347,
+      "projectedTies": 0.0319
     },
     "IND": {
-      "madePlayoffsPct": 0.0002,
+      "madePlayoffsPct": 0.0001,
       "wonDivisionPct": 0,
       "madeDivisionalPct": 0,
       "madeConfChampPct": 0,
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": 7,
-      "projectedWins": 5.6588,
-      "projectedLosses": 11.3059,
-      "projectedTies": 0.0353
+      "projectedWins": 5.6267,
+      "projectedLosses": 11.3373,
+      "projectedTies": 0.036
     },
     "JAX": {
-      "madePlayoffsPct": 0.9871,
-      "wonDivisionPct": 0.9818,
-      "madeDivisionalPct": 0.6247,
-      "madeConfChampPct": 0.3103,
-      "madeSuperBowlPct": 0.1591,
-      "wonSuperBowlPct": 0.0724,
-      "avgSeedIfMadePlayoffs": 3.458109614020869,
-      "projectedWins": 11.1283,
-      "projectedLosses": 5.834,
-      "projectedTies": 0.0377
+      "madePlayoffsPct": 0.998,
+      "wonDivisionPct": 0.9959,
+      "madeDivisionalPct": 0.6797,
+      "madeConfChampPct": 0.3572,
+      "madeSuperBowlPct": 0.1831,
+      "wonSuperBowlPct": 0.0832,
+      "avgSeedIfMadePlayoffs": 3.1773547094188377,
+      "projectedWins": 11.556,
+      "projectedLosses": 5.411,
+      "projectedTies": 0.033
     },
     "TEN": {
       "madePlayoffsPct": 0,
@@ -305,45 +305,45 @@
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": null,
-      "projectedWins": 3.5695,
-      "projectedLosses": 13.399,
-      "projectedTies": 0.0315
+      "projectedWins": 3.6229,
+      "projectedLosses": 13.3457,
+      "projectedTies": 0.0314
     },
     "DEN": {
-      "madePlayoffsPct": 0.9993,
-      "wonDivisionPct": 0.6568,
-      "madeDivisionalPct": 0.6594,
-      "madeConfChampPct": 0.3182,
-      "madeSuperBowlPct": 0.1405,
-      "wonSuperBowlPct": 0.0508,
-      "avgSeedIfMadePlayoffs": 2.953367357150005,
-      "projectedWins": 12.5859,
-      "projectedLosses": 4.379,
-      "projectedTies": 0.0351
+      "madePlayoffsPct": 0.9989,
+      "wonDivisionPct": 0.6724,
+      "madeDivisionalPct": 0.668,
+      "madeConfChampPct": 0.3238,
+      "madeSuperBowlPct": 0.1441,
+      "wonSuperBowlPct": 0.052,
+      "avgSeedIfMadePlayoffs": 2.8685554109520472,
+      "projectedWins": 12.5983,
+      "projectedLosses": 4.3672,
+      "projectedTies": 0.0345
     },
     "KC": {
-      "madePlayoffsPct": 0.9973,
-      "wonDivisionPct": 0.3432,
-      "madeDivisionalPct": 0.6141,
-      "madeConfChampPct": 0.3576,
-      "madeSuperBowlPct": 0.2023,
-      "wonSuperBowlPct": 0.1012,
-      "avgSeedIfMadePlayoffs": 4.400481299508673,
-      "projectedWins": 11.9962,
-      "projectedLosses": 4.9836,
-      "projectedTies": 0.0202
+      "madePlayoffsPct": 0.9968,
+      "wonDivisionPct": 0.3276,
+      "madeDivisionalPct": 0.6163,
+      "madeConfChampPct": 0.3475,
+      "madeSuperBowlPct": 0.1947,
+      "wonSuperBowlPct": 0.0958,
+      "avgSeedIfMadePlayoffs": 4.411516853932584,
+      "projectedWins": 11.9808,
+      "projectedLosses": 4.9969,
+      "projectedTies": 0.0223
     },
     "LV": {
-      "madePlayoffsPct": 0.0008,
+      "madePlayoffsPct": 0.0011,
       "wonDivisionPct": 0,
-      "madeDivisionalPct": 0.0001,
+      "madeDivisionalPct": 0,
       "madeConfChampPct": 0,
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
-      "avgSeedIfMadePlayoffs": 7,
-      "projectedWins": 6.1957,
-      "projectedLosses": 10.7735,
-      "projectedTies": 0.0308
+      "avgSeedIfMadePlayoffs": 6.909090909090909,
+      "projectedWins": 6.1783,
+      "projectedLosses": 10.7905,
+      "projectedTies": 0.0312
     },
     "LAC": {
       "madePlayoffsPct": 0,
@@ -353,105 +353,105 @@
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": null,
-      "projectedWins": 3.2786,
-      "projectedLosses": 13.6892,
-      "projectedTies": 0.0322
+      "projectedWins": 3.2821,
+      "projectedLosses": 13.6869,
+      "projectedTies": 0.031
     },
     "DAL": {
-      "madePlayoffsPct": 0.0327,
-      "wonDivisionPct": 0.0327,
-      "madeDivisionalPct": 0.0158,
-      "madeConfChampPct": 0.0061,
-      "madeSuperBowlPct": 0.0019,
-      "wonSuperBowlPct": 0.0007,
-      "avgSeedIfMadePlayoffs": 3.7981651376146788,
-      "projectedWins": 6.9542,
-      "projectedLosses": 10.0244,
-      "projectedTies": 0.0214
+      "madePlayoffsPct": 0.0258,
+      "wonDivisionPct": 0.0258,
+      "madeDivisionalPct": 0.0135,
+      "madeConfChampPct": 0.0052,
+      "madeSuperBowlPct": 0.0016,
+      "wonSuperBowlPct": 0.0006,
+      "avgSeedIfMadePlayoffs": 3.802325581395349,
+      "projectedWins": 6.9126,
+      "projectedLosses": 10.0617,
+      "projectedTies": 0.0257
     },
     "NYG": {
-      "madePlayoffsPct": 0.6877,
-      "wonDivisionPct": 0.6839,
-      "madeDivisionalPct": 0.2614,
-      "madeConfChampPct": 0.0876,
+      "madePlayoffsPct": 0.6921,
+      "wonDivisionPct": 0.6894,
+      "madeDivisionalPct": 0.2585,
+      "madeConfChampPct": 0.0819,
       "madeSuperBowlPct": 0.0149,
-      "wonSuperBowlPct": 0.0039,
-      "avgSeedIfMadePlayoffs": 3.2693034753526247,
-      "projectedWins": 8.9012,
-      "projectedLosses": 7.0699,
-      "projectedTies": 1.0289
+      "wonSuperBowlPct": 0.0041,
+      "avgSeedIfMadePlayoffs": 3.2937436786591534,
+      "projectedWins": 8.9018,
+      "projectedLosses": 7.067,
+      "projectedTies": 1.0312
     },
     "PHI": {
-      "madePlayoffsPct": 0.0001,
-      "wonDivisionPct": 0.0001,
+      "madePlayoffsPct": 0,
+      "wonDivisionPct": 0,
       "madeDivisionalPct": 0,
       "madeConfChampPct": 0,
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
-      "avgSeedIfMadePlayoffs": 4,
-      "projectedWins": 4.7242,
+      "avgSeedIfMadePlayoffs": null,
+      "projectedWins": 4.7235,
       "projectedLosses": 12.2464,
-      "projectedTies": 0.0294
+      "projectedTies": 0.0301
     },
     "WSH": {
-      "madePlayoffsPct": 0.2845,
-      "wonDivisionPct": 0.2833,
-      "madeDivisionalPct": 0.1174,
-      "madeConfChampPct": 0.0408,
-      "madeSuperBowlPct": 0.0085,
-      "wonSuperBowlPct": 0.0029,
-      "avgSeedIfMadePlayoffs": 3.4541300527240772,
-      "projectedWins": 7.7772,
-      "projectedLosses": 8.1926,
-      "projectedTies": 1.0302
+      "madePlayoffsPct": 0.2871,
+      "wonDivisionPct": 0.2848,
+      "madeDivisionalPct": 0.1188,
+      "madeConfChampPct": 0.0416,
+      "madeSuperBowlPct": 0.009,
+      "wonSuperBowlPct": 0.0025,
+      "avgSeedIfMadePlayoffs": 3.5033089515848137,
+      "projectedWins": 7.7675,
+      "projectedLosses": 8.2003,
+      "projectedTies": 1.0322
     },
     "CHI": {
-      "madePlayoffsPct": 0.997,
-      "wonDivisionPct": 0.4669,
-      "madeDivisionalPct": 0.5779,
-      "madeConfChampPct": 0.3136,
-      "madeSuperBowlPct": 0.11,
-      "wonSuperBowlPct": 0.0486,
-      "avgSeedIfMadePlayoffs": 3.7615847542627883,
-      "projectedWins": 13.0563,
-      "projectedLosses": 3.9103,
-      "projectedTies": 0.0334
+      "madePlayoffsPct": 0.998,
+      "wonDivisionPct": 0.4667,
+      "madeDivisionalPct": 0.5707,
+      "madeConfChampPct": 0.3192,
+      "madeSuperBowlPct": 0.1101,
+      "wonSuperBowlPct": 0.0521,
+      "avgSeedIfMadePlayoffs": 3.7561122244488976,
+      "projectedWins": 13.0817,
+      "projectedLosses": 3.8858,
+      "projectedTies": 0.0325
     },
     "DET": {
-      "madePlayoffsPct": 0.9505,
-      "wonDivisionPct": 0.2091,
-      "madeDivisionalPct": 0.5367,
-      "madeConfChampPct": 0.2419,
-      "madeSuperBowlPct": 0.0822,
-      "wonSuperBowlPct": 0.0383,
-      "avgSeedIfMadePlayoffs": 4.9380326144134665,
-      "projectedWins": 12.0966,
-      "projectedLosses": 4.8742,
-      "projectedTies": 0.0292
+      "madePlayoffsPct": 0.9565,
+      "wonDivisionPct": 0.2113,
+      "madeDivisionalPct": 0.5316,
+      "madeConfChampPct": 0.2349,
+      "madeSuperBowlPct": 0.0875,
+      "wonSuperBowlPct": 0.0395,
+      "avgSeedIfMadePlayoffs": 4.957762676424464,
+      "projectedWins": 12.0948,
+      "projectedLosses": 4.874,
+      "projectedTies": 0.0312
     },
     "GB": {
-      "madePlayoffsPct": 0.1689,
+      "madePlayoffsPct": 0.1591,
       "wonDivisionPct": 0,
-      "madeDivisionalPct": 0.0763,
-      "madeConfChampPct": 0.0215,
-      "madeSuperBowlPct": 0.0097,
-      "wonSuperBowlPct": 0.0037,
-      "avgSeedIfMadePlayoffs": 6.7347542924807575,
-      "projectedWins": 9.3465,
-      "projectedLosses": 7.625,
-      "projectedTies": 0.0285
+      "madeDivisionalPct": 0.0712,
+      "madeConfChampPct": 0.018,
+      "madeSuperBowlPct": 0.0068,
+      "wonSuperBowlPct": 0.0034,
+      "avgSeedIfMadePlayoffs": 6.720301697045883,
+      "projectedWins": 9.3218,
+      "projectedLosses": 7.6489,
+      "projectedTies": 0.0293
     },
     "MIN": {
-      "madePlayoffsPct": 0.9956,
-      "wonDivisionPct": 0.324,
-      "madeDivisionalPct": 0.4988,
-      "madeConfChampPct": 0.2116,
-      "madeSuperBowlPct": 0.0614,
-      "wonSuperBowlPct": 0.0248,
-      "avgSeedIfMadePlayoffs": 4.428786661309763,
-      "projectedWins": 12.2678,
-      "projectedLosses": 4.6901,
-      "projectedTies": 0.0421
+      "madePlayoffsPct": 0.9949,
+      "wonDivisionPct": 0.322,
+      "madeDivisionalPct": 0.4891,
+      "madeConfChampPct": 0.2045,
+      "madeSuperBowlPct": 0.0616,
+      "wonSuperBowlPct": 0.0245,
+      "avgSeedIfMadePlayoffs": 4.424967333400342,
+      "projectedWins": 12.2751,
+      "projectedLosses": 4.6833,
+      "projectedTies": 0.0416
     },
     "ATL": {
       "madePlayoffsPct": 0,
@@ -461,21 +461,21 @@
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": null,
-      "projectedWins": 4.2297,
-      "projectedLosses": 12.733,
-      "projectedTies": 0.0373
+      "projectedWins": 4.2121,
+      "projectedLosses": 12.7489,
+      "projectedTies": 0.039
     },
     "CAR": {
-      "madePlayoffsPct": 0.9137,
-      "wonDivisionPct": 0.9136,
-      "madeDivisionalPct": 0.4091,
-      "madeConfChampPct": 0.1563,
-      "madeSuperBowlPct": 0.037,
-      "wonSuperBowlPct": 0.012,
-      "avgSeedIfMadePlayoffs": 3.661814599978111,
-      "projectedWins": 8.921,
-      "projectedLosses": 8.0506,
-      "projectedTies": 0.0284
+      "madePlayoffsPct": 0.9138,
+      "wonDivisionPct": 0.9135,
+      "madeDivisionalPct": 0.4248,
+      "madeConfChampPct": 0.1616,
+      "madeSuperBowlPct": 0.0382,
+      "wonSuperBowlPct": 0.0138,
+      "avgSeedIfMadePlayoffs": 3.6354782228058657,
+      "projectedWins": 8.9745,
+      "projectedLosses": 7.9943,
+      "projectedTies": 0.0312
     },
     "NO": {
       "madePlayoffsPct": 0,
@@ -485,21 +485,21 @@
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": null,
-      "projectedWins": 4.8515,
-      "projectedLosses": 12.1107,
-      "projectedTies": 0.0378
+      "projectedWins": 4.846,
+      "projectedLosses": 12.1144,
+      "projectedTies": 0.0396
     },
     "TB": {
-      "madePlayoffsPct": 0.0868,
-      "wonDivisionPct": 0.0864,
-      "madeDivisionalPct": 0.0386,
-      "madeConfChampPct": 0.0152,
-      "madeSuperBowlPct": 0.0052,
-      "wonSuperBowlPct": 0.0018,
-      "avgSeedIfMadePlayoffs": 3.877880184331797,
-      "projectedWins": 7.4179,
-      "projectedLosses": 9.5427,
-      "projectedTies": 0.0394
+      "madePlayoffsPct": 0.0869,
+      "wonDivisionPct": 0.0865,
+      "madeDivisionalPct": 0.0453,
+      "madeConfChampPct": 0.0192,
+      "madeSuperBowlPct": 0.0054,
+      "wonSuperBowlPct": 0.0013,
+      "avgSeedIfMadePlayoffs": 3.84234752589183,
+      "projectedWins": 7.4368,
+      "projectedLosses": 9.528,
+      "projectedTies": 0.0352
     },
     "ARI": {
       "madePlayoffsPct": 0,
@@ -509,45 +509,45 @@
       "madeSuperBowlPct": 0,
       "wonSuperBowlPct": 0,
       "avgSeedIfMadePlayoffs": null,
-      "projectedWins": 5.3761,
-      "projectedLosses": 11.594,
-      "projectedTies": 0.0299
+      "projectedWins": 5.3751,
+      "projectedLosses": 11.5947,
+      "projectedTies": 0.0302
     },
     "LAR": {
-      "madePlayoffsPct": 0.3202,
+      "madePlayoffsPct": 0.3219,
       "wonDivisionPct": 0,
-      "madeDivisionalPct": 0.1825,
-      "madeConfChampPct": 0.0703,
-      "madeSuperBowlPct": 0.039,
-      "wonSuperBowlPct": 0.0218,
-      "avgSeedIfMadePlayoffs": 6.796377264209869,
-      "projectedWins": 9.3911,
-      "projectedLosses": 7.5728,
-      "projectedTies": 0.0361
+      "madeDivisionalPct": 0.1768,
+      "madeConfChampPct": 0.0602,
+      "madeSuperBowlPct": 0.0307,
+      "wonSuperBowlPct": 0.0141,
+      "avgSeedIfMadePlayoffs": 6.799316557937248,
+      "projectedWins": 9.3874,
+      "projectedLosses": 7.5794,
+      "projectedTies": 0.0332
     },
     "SF": {
       "madePlayoffsPct": 1,
       "wonDivisionPct": 1,
-      "madeDivisionalPct": 0.989,
-      "madeConfChampPct": 0.738,
-      "madeSuperBowlPct": 0.5829,
-      "wonSuperBowlPct": 0.3817,
-      "avgSeedIfMadePlayoffs": 1.0394,
-      "projectedWins": 15.1883,
-      "projectedLosses": 1.7984,
-      "projectedTies": 0.0133
+      "madeDivisionalPct": 0.9896,
+      "madeConfChampPct": 0.7506,
+      "madeSuperBowlPct": 0.5845,
+      "wonSuperBowlPct": 0.389,
+      "avgSeedIfMadePlayoffs": 1.039,
+      "projectedWins": 15.1911,
+      "projectedLosses": 1.793,
+      "projectedTies": 0.0159
     },
     "SEA": {
-      "madePlayoffsPct": 0.5623,
+      "madePlayoffsPct": 0.5639,
       "wonDivisionPct": 0,
-      "madeDivisionalPct": 0.2965,
-      "madeConfChampPct": 0.0971,
-      "madeSuperBowlPct": 0.0473,
-      "wonSuperBowlPct": 0.0226,
-      "avgSeedIfMadePlayoffs": 6.679174817712965,
-      "projectedWins": 10.3409,
-      "projectedLosses": 6.6234,
-      "projectedTies": 0.0357
+      "madeDivisionalPct": 0.3101,
+      "madeConfChampPct": 0.1031,
+      "madeSuperBowlPct": 0.0497,
+      "wonSuperBowlPct": 0.026,
+      "avgSeedIfMadePlayoffs": 6.686469232133357,
+      "projectedWins": 10.3314,
+      "projectedLosses": 6.6312,
+      "projectedTies": 0.0374
     }
   }
 }
