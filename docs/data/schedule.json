@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-18T03:39:46.047Z",
+  "updatedAt": "2026-12-18T10:15:08.537Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2297,9 +2297,9 @@
       "date": "2026-12-18T01:15Z",
       "home": "LAC",
       "away": "SF",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 31
     },
     {
       "id": "2026_15_SEA_PHI",
