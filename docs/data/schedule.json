@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-18T17:27:09.483Z",
+  "updatedAt": "2026-12-19T16:37:07.725Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2291,17 +2291,6 @@
       "awayScore": 9
     },
     {
-      "id": "2026_15_SF_LAC",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-18T01:15Z",
-      "home": "LAC",
-      "away": "SF",
-      "completed": true,
-      "homeScore": 21,
-      "awayScore": 31
-    },
-    {
       "id": "2026_15_SEA_PHI",
       "week": 15,
       "seasonType": "REG",
@@ -2322,6 +2311,17 @@
       "completed": false,
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "2026_15_SF_LAC",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-18T01:15Z",
+      "home": "LAC",
+      "away": "SF",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 31
     },
     {
       "id": "2026_15_MIA_GB",

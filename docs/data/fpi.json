@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:27:07.380Z",
+  "updatedAt": "2026-12-19T16:37:05.871Z",
   "source": "https://site.api.espn.com/apis/fitt/v3/sports/football/nfl/powerindex?limit=1000",
   "ratings": {
     "SF": {
@@ -103,7 +103,7 @@
       "def": -0.963
     },
     "BAL": {
-      "fpi": -3.446,
+      "fpi": -3.43,
       "off": -2.396,
       "def": -0.667
     },
