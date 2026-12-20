@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-19T16:37:07.725Z",
+  "updatedAt": "2026-12-20T20:29:51.870Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2291,39 +2291,6 @@
       "awayScore": 9
     },
     {
-      "id": "2026_15_SEA_PHI",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-19T22:00Z",
-      "home": "PHI",
-      "away": "SEA",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_CHI_BUF",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T01:20Z",
-      "home": "BUF",
-      "away": "CHI",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_SF_LAC",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-18T01:15Z",
-      "home": "LAC",
-      "away": "SF",
-      "completed": true,
-      "homeScore": 21,
-      "awayScore": 31
-    },
-    {
       "id": "2026_15_MIA_GB",
       "week": 15,
       "seasonType": "REG",
@@ -2454,6 +2421,39 @@
       "completed": false,
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "2026_15_SF_LAC",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-18T01:15Z",
+      "home": "LAC",
+      "away": "SF",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 31
+    },
+    {
+      "id": "2026_15_SEA_PHI",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-19T22:00Z",
+      "home": "PHI",
+      "away": "SEA",
+      "completed": true,
+      "homeScore": 17,
+      "awayScore": 25
+    },
+    {
+      "id": "2026_15_CHI_BUF",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T01:20Z",
+      "home": "BUF",
+      "away": "CHI",
+      "completed": true,
+      "homeScore": 34,
+      "awayScore": 28
     },
     {
       "id": "2026_15_NE_KC",
