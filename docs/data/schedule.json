@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-20T20:29:51.870Z",
+  "updatedAt": "2026-12-21T00:17:05.095Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2291,103 +2291,15 @@
       "awayScore": 9
     },
     {
-      "id": "2026_15_MIA_GB",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "GB",
-      "away": "MIA",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_IND_TEN",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "TEN",
-      "away": "IND",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_CLE_NYG",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "NYG",
-      "away": "CLE",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_BAL_PIT",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "PIT",
-      "away": "BAL",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_NO_TB",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "TB",
-      "away": "NO",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_ATL_WSH",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "WSH",
-      "away": "ATL",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_CIN_CAR",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "CAR",
-      "away": "CIN",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_JAX_HOU",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T18:00Z",
-      "home": "HOU",
-      "away": "JAX",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "2026_15_NYJ_ARI",
       "week": 15,
       "seasonType": "REG",
       "date": "2026-12-20T21:05Z",
       "home": "ARI",
       "away": "NYJ",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
+      "completed": true,
+      "homeScore": 14,
+      "awayScore": 35
     },
     {
       "id": "2026_15_DEN_LV",
@@ -2410,6 +2322,94 @@
       "completed": false,
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "2026_15_MIA_GB",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "GB",
+      "away": "MIA",
+      "completed": true,
+      "homeScore": 28,
+      "awayScore": 7
+    },
+    {
+      "id": "2026_15_IND_TEN",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "TEN",
+      "away": "IND",
+      "completed": true,
+      "homeScore": 20,
+      "awayScore": 14
+    },
+    {
+      "id": "2026_15_CLE_NYG",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "NYG",
+      "away": "CLE",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 13
+    },
+    {
+      "id": "2026_15_BAL_PIT",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "PIT",
+      "away": "BAL",
+      "completed": true,
+      "homeScore": 13,
+      "awayScore": 13
+    },
+    {
+      "id": "2026_15_NO_TB",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "TB",
+      "away": "NO",
+      "completed": true,
+      "homeScore": 20,
+      "awayScore": 32
+    },
+    {
+      "id": "2026_15_ATL_WSH",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "WSH",
+      "away": "ATL",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 22
+    },
+    {
+      "id": "2026_15_CIN_CAR",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "CAR",
+      "away": "CIN",
+      "completed": true,
+      "homeScore": 45,
+      "awayScore": 20
+    },
+    {
+      "id": "2026_15_JAX_HOU",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T18:00Z",
+      "home": "HOU",
+      "away": "JAX",
+      "completed": true,
+      "homeScore": 10,
+      "awayScore": 16
     },
     {
       "id": "2026_15_DET_MIN",
