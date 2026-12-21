@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-21T03:39:53.795Z",
+  "updatedAt": "2026-12-21T11:27:12.204Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2291,15 +2291,48 @@
       "awayScore": 9
     },
     {
-      "id": "2026_15_DET_MIN",
+      "id": "2026_15_NE_KC",
       "week": 15,
       "seasonType": "REG",
-      "date": "2026-12-21T01:20Z",
-      "home": "MIN",
-      "away": "DET",
+      "date": "2026-12-22T01:15Z",
+      "home": "KC",
+      "away": "NE",
       "completed": false,
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "2026_15_SF_LAC",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-18T01:15Z",
+      "home": "LAC",
+      "away": "SF",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 31
+    },
+    {
+      "id": "2026_15_SEA_PHI",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-19T22:00Z",
+      "home": "PHI",
+      "away": "SEA",
+      "completed": true,
+      "homeScore": 17,
+      "awayScore": 25
+    },
+    {
+      "id": "2026_15_CHI_BUF",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T01:20Z",
+      "home": "BUF",
+      "away": "CHI",
+      "completed": true,
+      "homeScore": 34,
+      "awayScore": 28
     },
     {
       "id": "2026_15_MIA_GB",
@@ -2423,48 +2456,15 @@
       "awayScore": 23
     },
     {
-      "id": "2026_15_SF_LAC",
+      "id": "2026_15_DET_MIN",
       "week": 15,
       "seasonType": "REG",
-      "date": "2026-12-18T01:15Z",
-      "home": "LAC",
-      "away": "SF",
+      "date": "2026-12-21T01:20Z",
+      "home": "MIN",
+      "away": "DET",
       "completed": true,
-      "homeScore": 21,
-      "awayScore": 31
-    },
-    {
-      "id": "2026_15_SEA_PHI",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-19T22:00Z",
-      "home": "PHI",
-      "away": "SEA",
-      "completed": true,
-      "homeScore": 17,
-      "awayScore": 25
-    },
-    {
-      "id": "2026_15_CHI_BUF",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T01:20Z",
-      "home": "BUF",
-      "away": "CHI",
-      "completed": true,
-      "homeScore": 34,
-      "awayScore": 28
-    },
-    {
-      "id": "2026_15_NE_KC",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-22T01:15Z",
-      "home": "KC",
-      "away": "NE",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 24,
+      "awayScore": 27
     },
     {
       "id": "2026_16_HOU_PHI",
