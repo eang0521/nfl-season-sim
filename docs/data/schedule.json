@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-21T00:17:05.095Z",
+  "updatedAt": "2026-12-21T03:39:53.795Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2291,34 +2291,12 @@
       "awayScore": 9
     },
     {
-      "id": "2026_15_NYJ_ARI",
+      "id": "2026_15_DET_MIN",
       "week": 15,
       "seasonType": "REG",
-      "date": "2026-12-20T21:05Z",
-      "home": "ARI",
-      "away": "NYJ",
-      "completed": true,
-      "homeScore": 14,
-      "awayScore": 35
-    },
-    {
-      "id": "2026_15_DEN_LV",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T21:25Z",
-      "home": "LV",
-      "away": "DEN",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_15_DAL_LAR",
-      "week": 15,
-      "seasonType": "REG",
-      "date": "2026-12-20T21:25Z",
-      "home": "LAR",
-      "away": "DAL",
+      "date": "2026-12-21T01:20Z",
+      "home": "MIN",
+      "away": "DET",
       "completed": false,
       "homeScore": null,
       "awayScore": null
@@ -2412,15 +2390,37 @@
       "awayScore": 16
     },
     {
-      "id": "2026_15_DET_MIN",
+      "id": "2026_15_NYJ_ARI",
       "week": 15,
       "seasonType": "REG",
-      "date": "2026-12-21T01:20Z",
-      "home": "MIN",
-      "away": "DET",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
+      "date": "2026-12-20T21:05Z",
+      "home": "ARI",
+      "away": "NYJ",
+      "completed": true,
+      "homeScore": 14,
+      "awayScore": 35
+    },
+    {
+      "id": "2026_15_DEN_LV",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T21:25Z",
+      "home": "LV",
+      "away": "DEN",
+      "completed": true,
+      "homeScore": 30,
+      "awayScore": 31
+    },
+    {
+      "id": "2026_15_DAL_LAR",
+      "week": 15,
+      "seasonType": "REG",
+      "date": "2026-12-20T21:25Z",
+      "home": "LAR",
+      "away": "DAL",
+      "completed": true,
+      "homeScore": 30,
+      "awayScore": 23
     },
     {
       "id": "2026_15_SF_LAC",
