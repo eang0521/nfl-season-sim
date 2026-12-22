@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-22T05:12:28.528Z",
+  "updatedAt": "2026-12-22T18:50:22.336Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2654,12 +2654,12 @@
       "awayScore": null
     },
     {
-      "id": "2026_17_DEN_NE",
+      "id": "2026_17_WSH_JAX",
       "week": 17,
       "seasonType": "REG",
-      "date": "2027-01-03T05:00Z",
-      "home": "NE",
-      "away": "DEN",
+      "date": "2027-01-02T21:30Z",
+      "home": "JAX",
+      "away": "WSH",
       "completed": false,
       "homeScore": null,
       "awayScore": null
@@ -2668,31 +2668,9 @@
       "id": "2026_17_KC_LAC",
       "week": 17,
       "seasonType": "REG",
-      "date": "2027-01-03T05:00Z",
+      "date": "2027-01-03T01:00Z",
       "home": "LAC",
       "away": "KC",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_17_LAR_TB",
-      "week": 17,
-      "seasonType": "REG",
-      "date": "2027-01-03T05:00Z",
-      "home": "TB",
-      "away": "LAR",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_17_WSH_JAX",
-      "week": 17,
-      "seasonType": "REG",
-      "date": "2027-01-03T05:00Z",
-      "home": "JAX",
-      "away": "WSH",
       "completed": false,
       "homeScore": null,
       "awayScore": null
@@ -2764,6 +2742,17 @@
       "awayScore": null
     },
     {
+      "id": "2026_17_LAR_TB",
+      "week": 17,
+      "seasonType": "REG",
+      "date": "2027-01-03T18:00Z",
+      "home": "TB",
+      "away": "LAR",
+      "completed": false,
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
       "id": "2026_17_SEA_CAR",
       "week": 17,
       "seasonType": "REG",
@@ -2800,9 +2789,20 @@
       "id": "2026_17_PHI_SF",
       "week": 17,
       "seasonType": "REG",
-      "date": "2027-01-04T01:20Z",
+      "date": "2027-01-03T21:25Z",
       "home": "SF",
       "away": "PHI",
+      "completed": false,
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "id": "2026_17_DEN_NE",
+      "week": 17,
+      "seasonType": "REG",
+      "date": "2027-01-04T01:20Z",
+      "home": "NE",
+      "away": "DEN",
       "completed": false,
       "homeScore": null,
       "awayScore": null
