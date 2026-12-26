@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-25T18:24:20.594Z",
+  "updatedAt": "2026-12-26T17:24:47.215Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2467,50 +2467,6 @@
       "awayScore": 23
     },
     {
-      "id": "2026_16_GB_CHI",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-25T18:00Z",
-      "home": "CHI",
-      "away": "GB",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_16_BUF_DEN",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-25T21:30Z",
-      "home": "DEN",
-      "away": "BUF",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_16_LAR_SEA",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-26T01:15Z",
-      "home": "SEA",
-      "away": "LAR",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "id": "2026_16_HOU_PHI",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-25T01:15Z",
-      "home": "PHI",
-      "away": "HOU",
-      "completed": true,
-      "homeScore": 13,
-      "awayScore": 17
-    },
-    {
       "id": "2026_16_CIN_IND",
       "week": 16,
       "seasonType": "REG",
@@ -2531,6 +2487,50 @@
       "completed": false,
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "2026_16_HOU_PHI",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-25T01:15Z",
+      "home": "PHI",
+      "away": "HOU",
+      "completed": true,
+      "homeScore": 13,
+      "awayScore": 17
+    },
+    {
+      "id": "2026_16_GB_CHI",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-25T18:00Z",
+      "home": "CHI",
+      "away": "GB",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 19
+    },
+    {
+      "id": "2026_16_BUF_DEN",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-25T21:30Z",
+      "home": "DEN",
+      "away": "BUF",
+      "completed": true,
+      "homeScore": 20,
+      "awayScore": 24
+    },
+    {
+      "id": "2026_16_LAR_SEA",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-26T01:15Z",
+      "home": "SEA",
+      "away": "LAR",
+      "completed": true,
+      "homeScore": 20,
+      "awayScore": 13
     },
     {
       "id": "2026_16_TB_ATL",
