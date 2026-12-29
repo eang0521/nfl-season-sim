@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-28T04:21:34.611Z",
+  "updatedAt": "2026-12-29T00:52:43.300Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2467,15 +2467,81 @@
       "awayScore": 23
     },
     {
-      "id": "2026_16_JAX_DAL",
+      "id": "2026_16_NYG_DET",
       "week": 16,
       "seasonType": "REG",
-      "date": "2026-12-28T01:20Z",
-      "home": "DAL",
-      "away": "JAX",
+      "date": "2026-12-29T01:15Z",
+      "home": "DET",
+      "away": "NYG",
       "completed": false,
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "id": "2026_16_HOU_PHI",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-25T01:15Z",
+      "home": "PHI",
+      "away": "HOU",
+      "completed": true,
+      "homeScore": 13,
+      "awayScore": 17
+    },
+    {
+      "id": "2026_16_GB_CHI",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-25T18:00Z",
+      "home": "CHI",
+      "away": "GB",
+      "completed": true,
+      "homeScore": 21,
+      "awayScore": 19
+    },
+    {
+      "id": "2026_16_BUF_DEN",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-25T21:30Z",
+      "home": "DEN",
+      "away": "BUF",
+      "completed": true,
+      "homeScore": 20,
+      "awayScore": 24
+    },
+    {
+      "id": "2026_16_LAR_SEA",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-26T01:15Z",
+      "home": "SEA",
+      "away": "LAR",
+      "completed": true,
+      "homeScore": 20,
+      "awayScore": 13
+    },
+    {
+      "id": "2026_16_CIN_IND",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-26T21:30Z",
+      "home": "IND",
+      "away": "CIN",
+      "completed": true,
+      "homeScore": 23,
+      "awayScore": 41
+    },
+    {
+      "id": "2026_16_WSH_MIN",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-27T01:00Z",
+      "home": "MIN",
+      "away": "WSH",
+      "completed": true,
+      "homeScore": 10,
+      "awayScore": 17
     },
     {
       "id": "2026_16_TB_ATL",
@@ -2566,81 +2632,15 @@
       "awayScore": 9
     },
     {
-      "id": "2026_16_HOU_PHI",
+      "id": "2026_16_JAX_DAL",
       "week": 16,
       "seasonType": "REG",
-      "date": "2026-12-25T01:15Z",
-      "home": "PHI",
-      "away": "HOU",
+      "date": "2026-12-28T01:20Z",
+      "home": "DAL",
+      "away": "JAX",
       "completed": true,
-      "homeScore": 13,
-      "awayScore": 17
-    },
-    {
-      "id": "2026_16_GB_CHI",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-25T18:00Z",
-      "home": "CHI",
-      "away": "GB",
-      "completed": true,
-      "homeScore": 21,
-      "awayScore": 19
-    },
-    {
-      "id": "2026_16_BUF_DEN",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-25T21:30Z",
-      "home": "DEN",
-      "away": "BUF",
-      "completed": true,
-      "homeScore": 20,
-      "awayScore": 24
-    },
-    {
-      "id": "2026_16_LAR_SEA",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-26T01:15Z",
-      "home": "SEA",
-      "away": "LAR",
-      "completed": true,
-      "homeScore": 20,
-      "awayScore": 13
-    },
-    {
-      "id": "2026_16_CIN_IND",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-26T21:30Z",
-      "home": "IND",
-      "away": "CIN",
-      "completed": true,
-      "homeScore": 23,
-      "awayScore": 41
-    },
-    {
-      "id": "2026_16_WSH_MIN",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-27T01:00Z",
-      "home": "MIN",
-      "away": "WSH",
-      "completed": true,
-      "homeScore": 10,
-      "awayScore": 17
-    },
-    {
-      "id": "2026_16_NYG_DET",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-29T01:15Z",
-      "home": "DET",
-      "away": "NYG",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
+      "homeScore": 24,
+      "awayScore": 30
     },
     {
       "id": "2026_17_BAL_CIN",
