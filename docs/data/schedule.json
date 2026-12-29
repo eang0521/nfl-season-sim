@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updatedAt": "2026-12-29T00:52:43.300Z",
+  "updatedAt": "2026-12-29T05:38:44.971Z",
   "games": [
     {
       "id": "2026_01_NE_SEA",
@@ -2467,17 +2467,6 @@
       "awayScore": 23
     },
     {
-      "id": "2026_16_NYG_DET",
-      "week": 16,
-      "seasonType": "REG",
-      "date": "2026-12-29T01:15Z",
-      "home": "DET",
-      "away": "NYG",
-      "completed": false,
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
       "id": "2026_16_HOU_PHI",
       "week": 16,
       "seasonType": "REG",
@@ -2641,6 +2630,17 @@
       "completed": true,
       "homeScore": 24,
       "awayScore": 30
+    },
+    {
+      "id": "2026_16_NYG_DET",
+      "week": 16,
+      "seasonType": "REG",
+      "date": "2026-12-29T01:15Z",
+      "home": "DET",
+      "away": "NYG",
+      "completed": true,
+      "homeScore": 17,
+      "awayScore": 10
     },
     {
       "id": "2026_17_BAL_CIN",
