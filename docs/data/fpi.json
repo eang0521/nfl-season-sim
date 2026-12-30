@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:40:14.059Z",
+  "updatedAt": "2026-12-30T23:34:03.573Z",
   "source": "https://site.api.espn.com/apis/fitt/v3/sports/football/nfl/powerindex?limit=1000",
   "ratings": {
     "SF": {
@@ -82,15 +82,15 @@
       "off": 1.331,
       "def": -0.957
     },
-    "NYG": {
-      "fpi": -2.231,
-      "off": -1.548,
-      "def": -0.978
-    },
     "WSH": {
       "fpi": -2.247,
       "off": -0.738,
       "def": -1.186
+    },
+    "NYG": {
+      "fpi": -2.302,
+      "off": -1.548,
+      "def": -0.978
     },
     "NYJ": {
       "fpi": -2.414,
